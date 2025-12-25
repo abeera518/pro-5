@@ -1,0 +1,1 @@
+ intinput("Enter a number : ")

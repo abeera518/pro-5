@@ -1,0 +1,3 @@
+n = int(input("Enter a number to find its fibonacci series: "))
+n=num
+
